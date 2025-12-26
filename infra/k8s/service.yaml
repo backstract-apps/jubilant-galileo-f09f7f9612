@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: jubilant-galileo-f09f7f9612-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: jubilant-galileo-f09f7f9612
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
